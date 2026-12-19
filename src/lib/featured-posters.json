@@ -1,0 +1,158 @@
+[
+  {
+    "id": "trex-jungle-jeep",
+    "name": "T. Rex Jungle Jeep",
+    "src": "/posters/trex-jungle-jeep.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 118,
+      "y": 835,
+      "size": 705
+    },
+    "category": "Adventure"
+  },
+  {
+    "id": "titanic-sunset",
+    "name": "Titanic Sunset",
+    "src": "/posters/titanic-sunset.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 232,
+      "y": 1115,
+      "size": 476
+    },
+    "category": "Cinema"
+  },
+  {
+    "id": "cricket-kumar-sangakkara",
+    "name": "Kumar Sangakkara Cover Drive",
+    "src": "/posters/cricket-kumar-sangakkara.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 246,
+      "y": 1151,
+      "size": 449
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-mahela-jayawardene",
+    "name": "Mahela Jayawardene Late Cut",
+    "src": "/posters/cricket-mahela-jayawardene.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 241,
+      "y": 1131,
+      "size": 458
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-brian-lara",
+    "name": "Brian Lara Cover Drive",
+    "src": "/posters/cricket-brian-lara.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 236,
+      "y": 1119,
+      "size": 469
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-jacques-kallis",
+    "name": "Jacques Kallis Straight Drive",
+    "src": "/posters/cricket-jacques-kallis.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 245,
+      "y": 1145,
+      "size": 449
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-rohit-sharma",
+    "name": "Rohit Sharma Pull Shot",
+    "src": "/posters/cricket-rohit-sharma.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 238,
+      "y": 1134,
+      "size": 464
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-rahul-dravid",
+    "name": "Rahul Dravid Cover Drive",
+    "src": "/posters/cricket-rahul-dravid.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 247,
+      "y": 1116,
+      "size": 446
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-virat-kohli",
+    "name": "Virat Kohli Cover Drive",
+    "src": "/posters/cricket-virat-kohli.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 255,
+      "y": 1195,
+      "size": 430
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-hashim-amla",
+    "name": "Hashim Amla Wristy Flick",
+    "src": "/posters/cricket-hashim-amla.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 272,
+      "y": 1218,
+      "size": 396
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-ricky-ponting",
+    "name": "Ricky Ponting Pull Shot",
+    "src": "/posters/cricket-ricky-ponting.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 252,
+      "y": 1168,
+      "size": 435
+    },
+    "category": "Cricket"
+  },
+  {
+    "id": "cricket-sachin-tendulkar",
+    "name": "Sachin Tendulkar Straight Drive",
+    "src": "/posters/cricket-sachin-tendulkar.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 263,
+      "y": 1211,
+      "size": 415
+    },
+    "category": "Cricket"
+  }
+]

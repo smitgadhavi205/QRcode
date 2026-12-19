@@ -1,0 +1,119 @@
+[
+  {
+    "id": "urban-mural-basketball",
+    "name": "Palm-lined Mural Basketball",
+    "src": "/posters/urban-mural-basketball.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 227,
+      "y": 510,
+      "size": 500
+    },
+    "category": "Urban"
+  },
+  {
+    "id": "urban-neon-motorcycle",
+    "name": "Neon Rain Motorcycle",
+    "src": "/posters/urban-neon-motorcycle.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 215,
+      "y": 502,
+      "size": 510
+    },
+    "category": "Urban"
+  },
+  {
+    "id": "urban-bridge-chase",
+    "name": "Downtown Bridge Police Chase",
+    "src": "/posters/urban-bridge-chase.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 196,
+      "y": 428,
+      "size": 548
+    },
+    "category": "Urban"
+  },
+  {
+    "id": "urban-hillside-mansion",
+    "name": "Hillside Mansion",
+    "src": "/posters/urban-hillside-mansion.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 191,
+      "y": 505,
+      "size": 550
+    },
+    "category": "Urban"
+  },
+  {
+    "id": "urban-desert-getaway",
+    "name": "Desert Highway Getaway",
+    "src": "/posters/urban-desert-getaway.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 168,
+      "y": 497,
+      "size": 598
+    },
+    "category": "Urban"
+  },
+  {
+    "id": "urban-pink-sports-car",
+    "name": "Pink Sports Car Sunset",
+    "src": "/posters/urban-pink-sports-car.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 218,
+      "y": 598,
+      "size": 505
+    },
+    "category": "Urban"
+  },
+  {
+    "id": "urban-coastal-helicopter",
+    "name": "Golden Hour Coastal Helicopter",
+    "src": "/posters/urban-coastal-helicopter.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 202,
+      "y": 550,
+      "size": 530
+    },
+    "category": "Urban"
+  },
+  {
+    "id": "urban-retro-nightclub",
+    "name": "Retro Neon Nightclub",
+    "src": "/posters/urban-retro-nightclub.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 227,
+      "y": 472,
+      "size": 484
+    },
+    "category": "Urban"
+  },
+  {
+    "id": "urban-tropical-speedboat",
+    "name": "Tropical Speedboat Harbor",
+    "src": "/posters/urban-tropical-speedboat.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 170,
+      "y": 525,
+      "size": 600
+    },
+    "category": "Urban"
+  }
+]

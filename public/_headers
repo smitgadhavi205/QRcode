@@ -1,0 +1,14 @@
+/assets/*
+  cache-control: public, max-age=31536000, immutable
+
+/posters/*
+  cache-control: public, max-age=604800, stale-while-revalidate=86400
+
+/posters/thumbs/*
+  cache-control: public, max-age=604800, stale-while-revalidate=86400
+
+/neon-gallery-atlas.webp
+  cache-control: public, max-age=604800, stale-while-revalidate=86400
+
+/themenstudio-mark.svg
+  cache-control: public, max-age=604800, stale-while-revalidate=86400

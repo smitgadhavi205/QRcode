@@ -1,0 +1,288 @@
+[
+  {
+    "id": "bgmi-armored-bunker",
+    "name": "Armored Soldier Bunker",
+    "src": "/posters/bgmi-armored-bunker.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 209,
+      "y": 884,
+      "size": 496
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-royal-palace",
+    "name": "Royal Warrior Palace",
+    "src": "/posters/bgmi-royal-palace.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 209,
+      "y": 859,
+      "size": 520
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-urban-warrior",
+    "name": "Urban Warrior",
+    "src": "/posters/bgmi-urban-warrior.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 234,
+      "y": 947,
+      "size": 472
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-snowy-watchtower",
+    "name": "Snowy Watchtower Sniper",
+    "src": "/posters/bgmi-snowy-watchtower.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 209,
+      "y": 927,
+      "size": 520
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-amusement-park",
+    "name": "Amusement Park Commando",
+    "src": "/posters/bgmi-amusement-park.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 220,
+      "y": 912,
+      "size": 493
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-river-bridge",
+    "name": "River Bridge Fighter",
+    "src": "/posters/bgmi-river-bridge.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 204,
+      "y": 900,
+      "size": 532
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-tropical-squad",
+    "name": "Tropical Squad Leader",
+    "src": "/posters/bgmi-tropical-squad.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 220,
+      "y": 963,
+      "size": 490
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-ancient-temple",
+    "name": "Ancient Temple Warrior",
+    "src": "/posters/bgmi-ancient-temple.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 209,
+      "y": 860,
+      "size": 520
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-desert-sharpshooter",
+    "name": "Desert Sharpshooter",
+    "src": "/posters/bgmi-desert-sharpshooter.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 232,
+      "y": 964,
+      "size": 476
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-stealth-fighter",
+    "name": "Tactical Stealth Fighter",
+    "src": "/posters/bgmi-stealth-fighter.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 218,
+      "y": 866,
+      "size": 501
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-helicopter",
+    "name": "Elite Helicopter Fighter",
+    "src": "/posters/bgmi-helicopter.webp",
+    "width": 940,
+    "height": 1672,
+    "qr": {
+      "x": 218,
+      "y": 884,
+      "size": 497
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "bgmi-foggy-dockside",
+    "name": "Foggy Dockside Commando",
+    "src": "/posters/bgmi-foggy-dockside.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 218,
+      "y": 977,
+      "size": 490
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-pochinok-rooftop",
+    "name": "Yellow Survivor at Pochinok",
+    "src": "/posters/ff-pochinok-rooftop.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 142,
+      "y": 873,
+      "size": 657
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-mill-village",
+    "name": "Mill Village Battle Duo",
+    "src": "/posters/ff-mill-village.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 109,
+      "y": 791,
+      "size": 723
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-rim-nam-village",
+    "name": "Hooded Survivor at Rim Nam Village",
+    "src": "/posters/ff-rim-nam-village.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 99,
+      "y": 745,
+      "size": 740
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-factory-rooftop",
+    "name": "Blue Armored Factory Warrior",
+    "src": "/posters/ff-factory-rooftop.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 112,
+      "y": 821,
+      "size": 713
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-bimasakti-squad",
+    "name": "Bimasakti Strip Squad",
+    "src": "/posters/ff-bimasakti-squad.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 98,
+      "y": 790,
+      "size": 745
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-blue-bermuda-house",
+    "name": "Tactical Survivor at Blue Bermuda House",
+    "src": "/posters/ff-blue-bermuda-house.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 110,
+      "y": 786,
+      "size": 721
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-peak-mansion",
+    "name": "White Haired Survivor at Peak Mansion",
+    "src": "/posters/ff-peak-mansion.webp",
+    "width": 940,
+    "height": 1672,
+    "qr": {
+      "x": 136,
+      "y": 823,
+      "size": 670
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-mars-electric",
+    "name": "Pink Survivor at Mars Electric",
+    "src": "/posters/ff-mars-electric.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 118,
+      "y": 743,
+      "size": 705
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-tropical-village",
+    "name": "Red Warrior at Tropical Village",
+    "src": "/posters/ff-tropical-village.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 99,
+      "y": 755,
+      "size": 742
+    },
+    "category": "Gaming"
+  },
+  {
+    "id": "ff-clock-tower",
+    "name": "Purple Masked Clock Tower Fighter",
+    "src": "/posters/ff-clock-tower.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 116,
+      "y": 835,
+      "size": 708
+    },
+    "category": "Gaming"
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ivory-gold-botanical",
+    "name": "Ivory and Gold Botanical",
+    "src": "/posters/ivory-gold-botanical.webp",
+    "width": 940,
+    "height": 1672,
+    "qr": {
+      "x": 111,
+      "y": 601,
+      "size": 718
+    },
+    "category": "Botanical"
+  },
+  {
+    "id": "black-marble-art-deco",
+    "name": "Black Marble Art Deco",
+    "src": "/posters/black-marble-art-deco.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 90,
+      "y": 555,
+      "size": 761
+    },
+    "category": "Luxury"
+  },
+  {
+    "id": "vintage-navy",
+    "name": "Vintage Navy",
+    "src": "/posters/vintage-navy.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 99,
+      "y": 590,
+      "size": 743
+    },
+    "category": "Vintage"
+  },
+  {
+    "id": "espresso",
+    "name": "Elegant Espresso",
+    "src": "/posters/espresso.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 81,
+      "y": 565,
+      "size": 779
+    },
+    "category": "Vintage"
+  },
+  {
+    "id": "blush-pressed-flower",
+    "name": "Blush Pressed Flower",
+    "src": "/posters/blush-pressed-flower.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 115,
+      "y": 537,
+      "size": 711
+    },
+    "category": "Botanical"
+  },
+  {
+    "id": "emerald-gold",
+    "name": "Emerald and Gold",
+    "src": "/posters/emerald-gold.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 71,
+      "y": 544,
+      "size": 799
+    },
+    "category": "Luxury"
+  },
+  {
+    "id": "midnight-gold-star",
+    "name": "Midnight Gold Star",
+    "src": "/posters/midnight-gold-star.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 103,
+      "y": 571,
+      "size": 734
+    },
+    "category": "Luxury"
+  },
+  {
+    "id": "royal-blue-porcelain",
+    "name": "Royal Blue Porcelain",
+    "src": "/posters/royal-blue-porcelain.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 108,
+      "y": 575,
+      "size": 724
+    },
+    "category": "Botanical"
+  },
+  {
+    "id": "brutalist-monochrome",
+    "name": "Brutalist Monochrome",
+    "src": "/posters/brutalist-monochrome.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 71,
+      "y": 626,
+      "size": 800
+    },
+    "category": "Minimal"
+  },
+  {
+    "id": "terracotta-mediterranean",
+    "name": "Terracotta Mediterranean",
+    "src": "/posters/terracotta-mediterranean.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 154,
+      "y": 578,
+      "size": 633
+    },
+    "category": "Architecture"
+  },
+  {
+    "id": "sage-botanical",
+    "name": "Sage Green Botanical",
+    "src": "/posters/sage-botanical.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 78,
+      "y": 557,
+      "size": 785
+    },
+    "category": "Botanical"
+  },
+  {
+    "id": "rustic-wildflower",
+    "name": "Rustic Wildflower",
+    "src": "/posters/rustic-wildflower.webp",
+    "width": 940,
+    "height": 1672,
+    "qr": {
+      "x": 102,
+      "y": 544,
+      "size": 736
+    },
+    "category": "Botanical"
+  },
+  {
+    "id": "teal-vintage-pharmacy",
+    "name": "Teal Vintage Pharmacy",
+    "src": "/posters/teal-vintage-pharmacy.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 80,
+      "y": 352,
+      "size": 781
+    },
+    "category": "Vintage"
+  },
+  {
+    "id": "wabi-sabi",
+    "name": "Wabi-sabi",
+    "src": "/posters/wabi-sabi.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 106,
+      "y": 562,
+      "size": 729
+    },
+    "category": "Minimal"
+  },
+  {
+    "id": "retro-peach-coral",
+    "name": "Retro Peach and Coral",
+    "src": "/posters/retro-peach-coral.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 99,
+      "y": 561,
+      "size": 745
+    },
+    "category": "Minimal"
+  },
+  {
+    "id": "burgundy-bridal",
+    "name": "Burgundy Bridal",
+    "src": "/posters/burgundy-bridal.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 85,
+      "y": 587,
+      "size": 771
+    },
+    "category": "Wedding"
+  },
+  {
+    "id": "warm-sand-arch",
+    "name": "Warm Sand Arch",
+    "src": "/posters/warm-sand-arch.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 160,
+      "y": 630,
+      "size": 620
+    },
+    "category": "Architecture"
+  },
+  {
+    "id": "dusty-blue",
+    "name": "Dusty Blue",
+    "src": "/posters/dusty-blue.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 97,
+      "y": 560,
+      "size": 747
+    },
+    "category": "Minimal"
+  },
+  {
+    "id": "lavender-watercolor",
+    "name": "Lavender Watercolor",
+    "src": "/posters/lavender-watercolor.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 105,
+      "y": 548,
+      "size": 731
+    },
+    "category": "Botanical"
+  },
+  {
+    "id": "forest-green-botanical",
+    "name": "Forest Green Botanical",
+    "src": "/posters/forest-green-botanical.webp",
+    "width": 941,
+    "height": 1672,
+    "qr": {
+      "x": 121,
+      "y": 555,
+      "size": 699
+    },
+    "category": "Botanical"
+  }
+]
